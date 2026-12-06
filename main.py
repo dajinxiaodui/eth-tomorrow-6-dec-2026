@@ -18,10 +18,11 @@ ENTRY = (
     "Call: ETH bounces to $1,420 tomorrow (from ~$1,340 now). "
     "The Dec 4-5 flush cut ETH ~19% in a week to $1,245, liquidating about "
     "$600M of longs - forced selling, not fresh conviction, drove the move. "
-    "With the cascade spent, shorts cover into a thin weekend book and "
-    "buyers defend the $1,312 pivot, lifting price back toward the $1,424 "
-    "high. Invalidation: an hourly close below $1,276 - if the pivot fails, "
-    "the flush is not over and the bounce call is wrong."
+    "With the cascade spent and perps reset, short covering meets buyers "
+    "defending the $1,312 pivot as Monday liquidity returns, lifting price "
+    "back toward the $1,424 high. Invalidation: an hourly close below "
+    "$1,276 - if the pivot fails, the flush is not over and the bounce "
+    "call is wrong."
 )
 
 
